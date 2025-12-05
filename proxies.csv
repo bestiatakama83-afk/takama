@@ -1,0 +1,66 @@
+country,ping,protocols,anonymityLevel,address
+Estonia,65ms,http,transparent,45.136.198.40:3128
+México,141ms,http,transparent,148.230.23.2:999
+Polonia,217ms,http,transparent,155.133.7.49:3128
+Colombia,187ms,http,transparent,190.90.100.195:999
+Filipinas,212ms,http,transparent,49.147.96.107:8082
+Singapur,157ms,http,elite,68.183.180.48:8080
+Estados Unidos,149ms,http,transparent,8.243.68.11:8080
+Bangladesh,170ms,http,transparent,119.148.46.153:1126
+Filipinas,218ms,http,transparent,120.28.216.166:8082
+Zambia,197ms,http,transparent,41.223.119.156:3128
+Estados Unidos,48ms,http,anonymous,144.125.164.158:8081
+Camboya,228ms,http,anonymous,103.139.138.121:8080
+Estados Unidos,55ms,http,anonymous,144.125.164.158:8080
+,170ms,http,transparent,103.13.204.11:8090
+Bangladesh,1192ms,http,transparent,103.245.204.85:1120
+Bangladesh,1186ms,http,transparent,103.4.146.49:1120
+China,323ms,http,transparent,39.185.41.193:5911
+Argentina,225ms,http,transparent,167.249.52.106:999
+Argentina,180ms,http,transparent,181.78.202.29:8080
+Venezuela,1167ms,http,transparent,200.59.186.178:999
+Venezuela,1178ms,http,transparent,200.59.191.234:999
+,172ms,http,transparent,160.19.19.101:8080
+Perú,1193ms,http,transparent,200.48.35.124:999
+Estados Unidos,3290ms,http,transparent,168.138.202.218:3128
+,143ms,http,transparent,45.189.252.93:999
+Alemania,1034ms,http,elite,68.183.65.150:8888
+Bangladesh,3210ms,http,transparent,115.127.44.14:1040
+Tailandia,183ms,http,transparent,223.204.86.61:8080
+Estados Unidos,163ms,http,transparent,38.194.246.34:999
+Perú,1208ms,http,transparent,200.48.35.125:999
+Perú,1208ms,http,transparent,200.48.35.123:999
+Estados Unidos,1174ms,http,transparent,154.18.255.117:1111
+Bangladesh,3217ms,http,transparent,45.117.63.190:8080
+Estados Unidos,1076ms,http,transparent,38.156.72.42:8080
+Indonesia,3205ms,http,transparent,103.83.179.151:1111
+Estados Unidos,1187ms,http,transparent,209.14.98.6:8080
+Perú,1215ms,http,transparent,200.48.35.122:999
+México,3187ms,http,transparent,200.188.112.141:999
+,3184ms,http,transparent,103.68.214.108:8080
+Turquía,3099ms,http,transparent,212.252.73.66:8080
+Bangladesh,7277ms,http,transparent,43.224.119.163:1120
+Bangladesh,7263ms,http,transparent,103.250.69.226:1120
+Arabia Saudita,3110ms,http,transparent,46.152.153.247:8080
+Egipto,3182ms,http,transparent,196.204.138.244:1976
+Indonesia,7269ms,http,transparent,103.83.178.45:8181
+Argentina,7331ms,http,transparent,167.249.52.91:999
+Tailandia,208ms,http,transparent,58.8.255.80:80
+China,218ms,http,elite,218.89.134.230:3333
+Vietnam,3232ms,http,elite,171.238.88.27:2097
+Vietnam,206ms,http,elite,103.82.23.118:5253
+Vietnam,1224ms,http,elite,171.238.88.111:2097
+China,142ms,http,elite,120.92.212.16:7890
+Japón,1284ms,http,elite,116.80.81.131:3128
+Vietnam,216ms,http,elite,113.161.93.174:6008
+Corea del Sur,234ms,http,elite,121.165.161.240:8835
+China,139ms,http,elite,120.92.212.16:8890
+Reino Unido,142ms,http,elite,193.104.179.115:3128
+China,309ms,http,elite,36.147.78.166:443
+China,312ms,http,elite,36.147.78.166:80
+Estados Unidos,148ms,http,elite,47.251.57.165:1080
+Estados Unidos,155ms,http,elite,4.149.153.123:3128
+Vietnam,217ms,http,elite,42.114.172.226:2068
+China,149ms,http,elite,36.110.143.55:8080
+Honduras,1166ms,http,elite,45.166.93.113:999
+Corea del Sur,222ms,http,elite,175.208.236.55:8007
